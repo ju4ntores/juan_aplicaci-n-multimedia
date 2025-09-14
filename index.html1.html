@@ -1,0 +1,191 @@
+<!doctype html>
+<!-- Recurso educativo multimedia: "Bienvenido a la UNAD" - archivo single-file HTML/CSS/JS
+     Adaptado con colores oficiales de la UNAD
+-->
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Recurso: Servicios institucionales - UNAD (Estudiantes de primera matrícula)</title>
+  <meta name="description" content="Guía interactiva para estudiantes nuevos de la UNAD sobre los principales servicios institucionales." />
+  <style>
+    :root{
+      --accent:#F47B20;   /* Naranja UNAD */
+      --primary:#004884;  /* Azul UNAD */
+      --muted:#555;
+      --bg:#f9f9f9;
+      --card:#fff;
+    }
+    body{font-family:Inter, system-ui, Arial, sans-serif;margin:0;background:var(--bg);color:#222}
+    header{
+      background:linear-gradient(90deg,var(--primary),#002d5c);
+      color:white;
+      padding:28px 20px
+    }
+    .container{max-width:1000px;margin:20px auto;padding:0 16px}
+    nav{display:flex;gap:8px;flex-wrap:wrap}
+    .nav-link{
+      background:rgba(255,255,255,0.1);
+      padding:8px 12px;
+      border-radius:8px;
+      color:#fff;
+      text-decoration:none;
+      transition:0.3s;
+    }
+    .nav-link:hover{background:var(--accent);color:#fff}
+    .hero{display:flex;gap:20px;align-items:center}
+    .hero h1{margin:0;font-size:1.6rem}
+
+    main{display:grid;grid-template-columns:1fr 320px;gap:18px}
+    .card{
+      background:var(--card);
+      padding:16px;
+      border-radius:12px;
+      box-shadow:0 6px 18px rgba(0,0,0,0.08)
+    }
+    section h2{margin-top:0;color:var(--primary)}
+    .sub{margin-bottom:12px}
+    .sub h3{margin:0;font-size:1rem;color:var(--accent)}
+    .sub p{margin:6px 0;color:var(--muted)}
+    aside .mini{display:flex;flex-direction:column;gap:8px}
+    .img-placeholder{
+      width:100%;
+      height:150px;
+      background:#eaf0f7;
+      border-radius:8px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:var(--primary);
+      font-weight:bold
+    }
+
+    footer{padding:16px;text-align:center;color:var(--muted);font-size:0.9rem}
+
+    /* responsive */
+    @media(max-width:900px){main{grid-template-columns:1fr}aside{order:2}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container hero">
+      <div>
+        <h1>Bienvenido a la UNAD — Guía rápida para estudiantes de primera matrícula</h1>
+        <p style="color:rgba(255,255,255,0.9);margin-top:8px">Recurso interactivo con 5 secciones principales, subsecciones con texto real, imágenes y herramientas web.</p>
+      </div>
+      <nav aria-label="Navegación rápida">
+        <a class="nav-link" href="#serv-acad">Servicios Académicos</a>
+        <a class="nav-link" href="#serv-apoyo">Servicios de Apoyo</a>
+        <a class="nav-link" href="#plataformas">Plataformas Digitales</a>
+        <a class="nav-link" href="#vida-univ">Vida Universitaria</a>
+        <a class="nav-link" href="#contacto">Contacto y trámites</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div>
+      <!-- Sección 1 -->
+      <section id="serv-acad" class="card">
+        <h2>1. Servicios Académicos</h2>
+        <div class="sub">
+          <h3>1.1 Matriculación y horarios</h3>
+          <p>Información sobre cómo realizar la matrícula, fechas importantes, pautas para el pago y cómo consultar horarios en el sistema SIA. [REEMPLAZAR CON FECHAS Y ENLACES OFICIALES]</p>
+          <div class="img-placeholder">Imagen: oficina de matrícula / captura SIA</div>
+        </div>
+        <div class="sub">
+          <h3>1.2 Asesoría y tutorías</h3>
+          <p>Cómo solicitar tutorías, horarios de atención de los tutores, espacios de apoyo académico y contacto con el tutor.</p>
+          <div class="img-placeholder">Imagen: tutor virtual / reunión</div>
+        </div>
+      </section>
+
+      <!-- Sección 2 -->
+      <section id="serv-apoyo" class="card" style="margin-top:18px">
+        <h2>2. Servicios de Apoyo institucional</h2>
+        <div class="sub">
+          <h3>2.1 Biblioteca y recursos digitales</h3>
+          <p>Acceso a la biblioteca virtual, cómo buscar libros, bases de datos y pedir préstamos interbibliotecarios.</p>
+          <div class="img-placeholder">Imagen: biblioteca virtual</div>
+        </div>
+        <div class="sub">
+          <h3>2.2 Bienestar y apoyo psicosocial</h3>
+          <p>Servicios de salud mental, líneas de atención, programas de bienestar y cómo agendar citas.</p>
+          <div class="img-placeholder">Imagen: bienestar universitario</div>
+        </div>
+      </section>
+
+      <!-- Sección 3 -->
+      <section id="plataformas" class="card" style="margin-top:18px">
+        <h2>3. Plataformas digitales y herramientas</h2>
+        <div class="sub">
+          <h3>3.1 Aula Virtual y SIA</h3>
+          <p>Pasos para ingresar al Aula Virtual, cómo encontrar tus cursos, entregar trabajos y consultar notas en SIA.</p>
+          <div class="img-placeholder">Imagen: captura aula virtual</div>
+        </div>
+        <div class="sub">
+          <h3>3.2 Correo institucional y comunicaciones</h3>
+          <p>Cómo activar y configurar tu correo UNAD, canales oficiales de comunicación y recomendaciones de seguridad.</p>
+          <div class="img-placeholder">Imagen: icono correo institucional</div>
+        </div>
+      </section>
+
+      <!-- Sección 4 -->
+      <section id="vida-univ" class="card" style="margin-top:18px">
+        <h2>4. Vida universitaria</h2>
+        <div class="sub">
+          <h3>4.1 Redes estudiantiles y grupos</h3>
+          <p>Información sobre agrupaciones estudiantiles, cómo unirse a semilleros y actividades extracurriculares.</p>
+          <div class="img-placeholder">Imagen: reunión estudiantil</div>
+        </div>
+        <div class="sub">
+          <h3>4.2 Oportunidades de formación</h3>
+          <p>Programas de formación complementaria, diplomados, cursos cortos y convocatorias internas.</p>
+          <div class="img-placeholder">Imagen: certificados y diplomas</div>
+        </div>
+      </section>
+
+      <!-- Sección 5 -->
+      <section id="contacto" class="card" style="margin-top:18px">
+        <h2>5. Trámites, contacto y soporte</h2>
+        <div class="sub">
+          <h3>5.1 Atención al usuario</h3>
+          <p>Direcciones, teléfonos y horarios de los puntos de atención de la UNAD.</p>
+          <div class="img-placeholder">Imagen: punto de atención</div>
+        </div>
+        <div class="sub">
+          <h3>5.2 Preguntas frecuentes</h3>
+          <p>Listado con las preguntas más comunes para estudiantes nuevos.</p>
+          <div class="img-placeholder">Imagen: FAQ</div>
+        </div>
+      </section>
+    </div>
+
+    <aside>
+      <div class="card">
+        <h3>Recursos rápidos</h3>
+        <div class="mini">
+          <a href="#" onclick="openResource('matricula')">Cómo matricularse</a>
+          <a href="#" onclick="openResource('aula')">Entrar al Aula Virtual</a>
+          <a href="#" onclick="openResource('biblioteca')">Biblioteca virtual</a>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <footer>
+    <div class="container">Creado como recurso educativo — Colores oficiales UNAD (azul y naranja).</div>
+  </footer>
+
+  <script>
+    function openResource(key){
+      const map = {
+        'matricula': '#serv-acad',
+        'aula': '#plataformas',
+        'biblioteca': '#serv-apoyo'
+      };
+      location.hash = map[key] || '#';
+    }
+  </script>
+</body>
+</html>
